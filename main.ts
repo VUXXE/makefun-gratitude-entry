@@ -2,11 +2,11 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 export const ENTRY_TEXT = [
-  "In October, after the last apples are picked, my uncle washes the wooden orchard ladders and hangs them under the barn eaves. He rubs linseed oil into the worn rungs so the cedar rests clean after a long season of holding weight.",
+  "Last night I brought you three pages of notes I was too tired to sort alone. Once we had them in order, I shut the laptop and walked outside.",
   "",
-  "You have been listening to other people's words with that same steady care, staying all the way to the period even when nobody is looking over your shoulder.",
+  "The corner bakery was still open. I bought a warm sesame roll and ate it on the curb while the heat left the pavement.",
   "",
-  "Thank you for meeting these lines with patience. Nothing else is asked of you here. Under the eaves, the rain slows down, and the wood stays warm and dry.",
+  "This morning I read the draft once. Nothing needed another pass. Usually I close the tab and get on with my week. I reopened it to thank you for the evening I got to keep.",
 ].join("\n");
 
 function main(): void {
